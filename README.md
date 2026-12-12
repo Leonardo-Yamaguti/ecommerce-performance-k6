@@ -71,9 +71,9 @@ Na execução aberta selecionada, foram encontrados três endpoints acima dos SL
 
 | Endpoint | Requests | Duração média | HTTP 5xx | Taxa de erros |
 |---|---:|---:|---:|---:|
-| `GET /products` | 1.560 | 704,38 ms | 0 | 0,00% |
-| `GET /search/products` | 1.560 | 1.713,08 ms | 0 | 0,00% |
-| `GET /orders` | 779 | 50,73 ms | 208 | 26,70% |
+| `GET /products` | 1.560 | 703,90 ms | 0 | 0,00% |
+| `GET /search/products` | 1.560 | 1.711,69 ms | 0 | 0,00% |
+| `GET /orders` | 779 | 50,61 ms | 198 | 25,42% |
 
 O documento apresenta as requests, os trechos de código, as métricas e as instruções para reprodução. Houve zero respostas 4xx, erros de transporte, contratos inesperados e iterações descartadas. As médias e taxas são calculadas por endpoint na fase de carga, sem incluir setup.
 
