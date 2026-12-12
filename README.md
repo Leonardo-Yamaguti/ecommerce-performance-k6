@@ -10,7 +10,7 @@ Requisitos: **Node.js 22+**, npm e **Grafana k6 1.6.1** no PATH (versão fixada 
 
 Instalação oficial do k6: https://grafana.com/docs/k6/latest/set-up/install-k6/
 
-No Windows, baixe e extraia `k6-v1.6.1-windows-amd64.zip` da [release oficial v1.6.1](https://github.com/grafana/k6/releases/tag/v1.6.1). Adicione a pasta que contém `k6.exe` ao PATH ou informe seu caminho em `K6_BIN` no `.env`. No Linux/macOS, use o binário correspondente dessa mesma release. Confirme `k6 version`. Não é necessário Docker.
+No Windows, baixe e extraia `k6-v1.6.1-windows-amd64.zip` da [release oficial v1.6.1](https://github.com/grafana/k6/releases/tag/v1.6.1). Adicione a pasta que contém `k6.exe` ao PATH ou informe seu caminho em `K6_BIN` no `.env`. No Linux/macOS, use o binário correspondente dessa mesma release. Confirme `k6 version`. O runner exige exatamente a versão de `.k6-version` e interrompe antes da carga se houver divergência. Não é necessário Docker.
 
 ```bash
 git clone https://github.com/Leonardo-Yamaguti/ecommerce-performance-k6.git
@@ -36,11 +36,11 @@ Para explorar o Swagger sem executar carga: `npm start`, depois http://localhost
 | Rampup e rampdown (`stages`) | [`test/k6/lib/config.js`](test/k6/lib/config.js), `scenario()` | Fechado sobe de 0 para 3 e 8 VUs, mantém 8 e desce para 0. Aberto sobe de 0 para 30 e 90 iterações/s, mantém 90 e desce para 0. |
 | Think time (`sleep`) | [`test/k6/lib/flows.js`](test/k6/lib/flows.js), `closedJourney()` | Pausas configuráveis de 0,5 s entre navegação, busca e consulta de pedidos; `THINK_TIME` controla o tempo. Não há sleep no fluxo aberto, cuja cadência é controlada pelo executor. |
 | Checks | [`test/k6/lib/client.js`](test/k6/lib/client.js), `request()` | Verifica HTTP 200/201 e contrato JSON: página contém produtos, pedidos contêm array e cadastro/login retornam usuário/token válidos. Respostas 503 reprovam os checks e continuam registradas. |
-| Thresholds | [`test/k6/lib/metrics.js`](test/k6/lib/metrics.js), `thresholds()` | Por endpoint: `http_req_duration` com `avg<=400` e `application_errors` com `rate<=0.01`. Exige requests em todas as rotas exercitadas, nenhum 4xx, erro de transporte ou contrato inválido. Aberto também exige zero `dropped_iterations` e >=100 amostras para cada endpoint-alvo. |
+| Thresholds | [`test/k6/lib/metrics.js`](test/k6/lib/metrics.js), `thresholds()` | Por endpoint e fase (`setup`/`load`): `http_req_duration` com `avg<=400` e `application_errors` com `rate<=0.01`. Exige requests em todas as rotas exercitadas, nenhum 4xx, erro de transporte ou contrato inválido. Aberto também exige zero `dropped_iterations` e >=100 amostras para cada endpoint-alvo. |
 | Dados dinâmicos únicos | [`test/k6/lib/data.js`](test/k6/lib/data.js), `uniqueUser()` | E-mail combina UUID da execução, `exec.vu.idInTest` e `exec.scenario.iterationInTest`. Cada VU fechado cadastra seu próprio usuário na primeira iteração; execuções e VUs não disputam e-mails. |
 | Reaproveitamento de outra request | [`test/k6/lib/auth.js`](test/k6/lib/auth.js) e [`performance.js`](test/k6/performance.js) | `POST /auth/register` prepara a conta, `POST /auth/login` retorna JWT e o token é usado como Bearer em `GET /orders`. O token do login em setup também é validado em `/auth/me` e reutilizado no cenário aberto. |
 | Variáveis de ambiente | [`test/k6/lib/config.js`](test/k6/lib/config.js), [`scripts/run-performance.cjs`](scripts/run-performance.cjs), [`.env.example`](.env.example) | Configuração via `__ENV`: URL, credenciais do laboratório, VUs, throughput, think time e limites. O runner carrega `.env` e transmite variáveis ao processo k6. |
-| SharedArray e Data Driven | [`test/k6/lib/data.js`](test/k6/lib/data.js) e [`test/k6/data/personas.json`](test/k6/data/personas.json) | JSON externo é aberto e validado no contexto init dentro de `new SharedArray(...)`. Termo, categoria, faixa de preços e nome variam conforme a iteração. Categorias seguem os dados reais da API, mesmo quando o nome comercial parece diferente. |
+| SharedArray e Data Driven | [`test/k6/lib/data.js`](test/k6/lib/data.js) e [`test/k6/data/personas.json`](test/k6/data/personas.json) | JSON externo é aberto e validado no contexto init dentro de `new SharedArray(...)`. Termo, categoria, faixa de preços e nome variam conforme a iteração. No aberto, a escolha da persona varia por bloco de cinco iterações, mantendo o mix 40/40/20 e passando todas as personas por produtos e buscas. Categorias seguem os dados reais da API, mesmo quando o nome comercial parece diferente. |
 | `setup()` | [`test/k6/performance.js`](test/k6/performance.js) | Antes da carga, verifica `/status`, faz login e verifica `/auth/me`. Retorna token e identificador da execução aos VUs; indisponibilidade cancela o teste. |
 | Métricas customizadas | [`test/k6/lib/metrics.js`](test/k6/lib/metrics.js) | `Rate`: `application_errors` (HTTP 5xx), `invalid_requests` (4xx), `transport_errors` e `contract_errors`. `Counter`: `users_registered` e `journeys_completed`. `Trend`: `journey_duration` em ms. |
 | Modelo fechado | [`test/k6/lib/config.js`](test/k6/lib/config.js) e `closedJourney()` | Executor `ramping-vus`; cada VU só inicia a próxima jornada após concluir a anterior e seu think time. A taxa obtida depende do tempo de resposta. |
@@ -83,16 +83,16 @@ Cada execução cria `reports/<data-hora>_<perfil>/` com:
 
 - `dashboard.html`: **web dashboard nativo do k6**, autocontido, exportado com `K6_WEB_DASHBOARD=true` e `K6_WEB_DASHBOARD_EXPORT`. Abra no navegador. Não é um HTML simulado pelo projeto.
 - `summary.json`: agregados e resultado de todos os thresholds.
-- `metrics.json.gz`: pontos brutos, timestamps, URL completa na tag `request_url`, status e tags, sem credenciais. O analisador lê por streaming.
+- `metrics.json.gz`: pontos brutos, timestamps, URL completa na tag `request_url`, status e tags, sem credenciais. O analisador lê por streaming e agrega contagem, soma, mínimo, máximo e erros sem guardar uma lista de durações.
 - `evidence.json` e `evidence.md`: métricas por endpoint, distribuição de HTTP status, exemplos reais e classificação da execução.
 - `run.json`: versão do k6/Node, ambiente, carga, horários, commit da API, hashes dos testes e exit code real.
 - `k6.log` / `api.log`: logs do teste e do servidor.
 
-`reports/latest.json` aponta para a execução mais recente. Essas saídas são ignoradas no Git para não acumular execuções. A pasta **[`evidence/`](evidence/)** contém as evidências selecionadas para entrega e sua identificação exata. Os JSON/GZip permitem conferir os números do documento de bônus. O analisador também compara média e taxa de erros dos pontos brutos aos agregados nativos.
+`reports/latest.json` aponta para a execução mais recente. Essas saídas são ignoradas no Git para não acumular execuções. A pasta **[`evidence/`](evidence/)** contém as evidências selecionadas para entrega e sua identificação exata. Os JSON/GZip permitem conferir os números do documento de bônus. O analisador também compara médias, contagens e taxas de erros dos pontos brutos aos agregados nativos. Métricas ausentes, amostras incompletas e divergências interrompem a análise; não são tratadas como zero. Para manter a memória estável, o p95 é obtido do resumo nativo filtrado por endpoint e `phase=load`, e a lista de URLs exemplificadas é limitada a 25 por endpoint. Todas as requests continuam entrando nas métricas.
 
 Para regenerar o PDF, opcionalmente instale Python 3.11+, `pip install -r scripts/requirements-report.txt` e execute `python scripts/make-bonus-report.py`. Essas dependências não são necessárias para executar os testes.
 
-O dashboard agrega séries temporais da execução. Para a média por endpoint exigida no bônus, consulte `evidence.md`/`evidence.json`: os resultados são recalculados a partir dos pontos brutos, incluindo respostas 5xx e excluindo requests de setup.
+O dashboard agrega séries temporais da execução. Para a média por endpoint exigida no bônus, consulte `evidence.md`/`evidence.json`: as contagens, médias e taxas de erro são recalculadas a partir dos pontos brutos, incluindo respostas 5xx e excluindo requests de setup. O p95 é lido do resumo nativo da mesma fase. Os thresholds de setup e load são separados, inclusive para login.
 
 Configurações de exportação: período de 1 s para obter gráficos mesmo em smoke; `K6_WEB_DASHBOARD_PORT=-1` evita servidor de dashboard aberto impedir o encerramento em CI.
 
@@ -126,7 +126,7 @@ A implementação de degradação original está em `src/utils/performance.js`. 
 ## GitHub Actions
 
 - **Validação do projeto**: a cada push/PR e manualmente, instala as dependências, confere que a API original foi preservada, roda os testes funcionais e do analisador e executa smoke real com exportação de HTML. Esse job deve passar.
-- **Carga K6 e evidências de SLO**: execução manual na aba Actions, perfil `all`, `closed` ou `open`. Os thresholds permanecem ativos; uma violação de SLO reprova esse job com exit code 99. Artefatos são publicados com `if: always()` para permitir análise da reprovação.
+- **Carga K6 e evidências de SLO**: execução manual na aba Actions, perfil `all`, `closed` ou `open`. Os thresholds permanecem ativos; uma violação de SLO reprova esse job com exit code 99. Artefatos são publicados com `if: always()` para permitir análise da reprovação. Cada perfil também adiciona uma tabela de amostras, média, p95, erros e diagnóstico ao resumo do job (`GITHUB_STEP_SUMMARY`), mantendo o exit code original.
 
 Não há `continue-on-error`, filtros de requests falhas ou remoção de thresholds. Baixe o artefato do job para obter os relatórios daquela execução. Não há necessidade de configurar secrets.
 
@@ -146,6 +146,8 @@ reports/                    Novas execuções, ignoradas no Git
 ```
 
 A origem e o commit exatos estão em [`docs/api-origin.json`](docs/api-origin.json); `npm run verify:api` confere SHA-256 de todos os arquivos de `src/`. O README original está em [`docs/API-ORIGINAL.md`](docs/API-ORIGINAL.md). A API permanece inalterada, com atribuição ao projeto do professor.
+
+Os testes do analisador verificam agregação de médias/contagens, métodos HTTP nos relatórios, bônus por 5xx, rejeição de 4xx/transporte/contratos inválidos, métricas ausentes ou divergentes, limite de exemplos e resumo do Actions. Também verificam a distribuição 40/40/20 com todas as personas e a validação da versão do K6. Os fixtures desses testes são sintéticos e identificados como unitários; os documentos de entrega usam somente as execuções reais em `evidence/`.
 
 Os testes funcionais originais são preservados. `tests/reset-rate.cjs` apenas limpa o monitor de taxa entre casos funcionais independentes, evitando que um caso dispare a degradação do seguinte. Esse arquivo não é carregado na execução K6 e não altera os perfis de performance.
 
