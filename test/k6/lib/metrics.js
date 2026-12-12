@@ -10,7 +10,7 @@ export const journeyDuration = new Trend('journey_duration', true);
 
 export function thresholds(config) {
   const result = {
-    // Falhas do gerador ou pré-condições inválidas nunca contam como bônus.
+    // Falhas do gerador ou pré-condições inválidas invalidam a execução.
     invalid_requests: ['rate==0'], transport_errors: ['rate==0'], contract_errors: ['rate==0'],
     'checks{phase:setup}': ['rate==1'],
   };
