@@ -43,7 +43,7 @@ export function scenario() {
     executor: 'ramping-arrival-rate', exec: 'openRequest', startRate: 0, timeUnit: '1s',
     preAllocatedVUs: config.preAllocatedVus, maxVUs: config.maxVus,
     stages: [
-      { duration: '10s', target: 30 },
+      { duration: '10s', target: Math.min(30, config.arrivalRate) },
       { duration: '10s', target: config.arrivalRate },
       { duration: '30s', target: config.arrivalRate },
       { duration: '10s', target: 0 },

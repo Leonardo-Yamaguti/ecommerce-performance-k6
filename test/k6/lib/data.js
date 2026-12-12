@@ -5,7 +5,8 @@ export const personas = new SharedArray('personas de compra', function () {
   const rows = JSON.parse(open('../data/personas.json'));
   if (!Array.isArray(rows) || rows.length === 0) throw new Error('Massa de dados vazia');
   for (const row of rows) {
-    if (!row.name || !row.term || !row.category || row.minPrice < 0 || row.maxPrice < row.minPrice) {
+    if (!row.name || !row.term || !row.category || !Number.isFinite(row.minPrice) ||
+        !Number.isFinite(row.maxPrice) || row.minPrice < 0 || row.maxPrice < row.minPrice) {
       throw new Error('Persona inválida');
     }
   }
