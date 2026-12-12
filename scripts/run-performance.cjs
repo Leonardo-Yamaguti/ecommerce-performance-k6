@@ -4,7 +4,8 @@ const os = require('node:os');
 const net = require('node:net');
 const crypto = require('node:crypto');
 const { spawn, spawnSync } = require('node:child_process');
-const { analyze } = require('./analyze.cjs');
+const { analyze, renderStepSummary } = require('./analyze.cjs');
+const { assertK6Version } = require('./runtime.cjs');
 
 const root = path.resolve(__dirname, '..');
 process.chdir(root);
@@ -21,6 +22,7 @@ const port = Number(baseUrl.port || 80);
 const k6 = process.env.K6_BIN || 'k6';
 const version = spawnSync(k6, ['version'], { encoding: 'utf8' });
 if (version.error || version.status !== 0) throw new Error('Instale k6 1.6.1 no PATH ou configure K6_BIN com o caminho do executável');
+assertK6Version(version.stdout, fs.readFileSync('.k6-version', 'utf8').trim());
 
 async function ensurePortFree() {
   await new Promise((resolve, reject) => {
@@ -111,6 +113,7 @@ async function run(profile) {
     fs.writeFileSync(path.join(directory, 'run.json'), JSON.stringify(metadata, null, 2) + '\n');
     const evidence = await analyze(directory, metadata);
     if (!fs.existsSync(path.join(directory, 'dashboard.html'))) throw new Error('Dashboard HTML não foi exportado');
+    if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, renderStepSummary(evidence));
     fs.writeFileSync(path.join(root, 'reports', 'latest.json'), JSON.stringify({ directory: path.relative(root, directory), outcome: evidence.outcome }, null, 2) + '\n');
     console.log(`Resultado: ${evidence.outcome}; bônus: ${evidence.bonusEndpoints.join(', ') || 'nenhum'}; exit code: ${metadata.k6ExitCode}`);
     return evidence.outcome === 'test_failed' ? (metadata.k6ExitCode || 1) : metadata.k6ExitCode;
@@ -129,5 +132,8 @@ async function run(profile) {
   process.exitCode = finalCode;
 })().catch(async error => {
   console.error(error.message);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n### Falha na execução K6\n\n${error.message.replace(/[\r\n]/g, ' ')}\n`);
+  }
   await stop(k6Child); await stop(apiChild); process.exitCode = 1;
 });
