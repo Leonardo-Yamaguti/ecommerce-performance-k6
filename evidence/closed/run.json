@@ -1,7 +1,7 @@
 {
-  "runId": "916b27f1-f5bc-48a1-a5a8-39d6141d43c4",
+  "runId": "5ab693e2-d4b9-435f-8535-c5985413400d",
   "profile": "closed",
-  "startedAt": "2026-12-12T17:01:20.862Z",
+  "startedAt": "2026-12-12T18:14:46.981Z",
   "baseUrl": "http://127.0.0.1:3000",
   "apiCommit": "2aa7a155eaf4d2de665940fcfa5a9d8cfc5e3119",
   "k6Version": "k6 v1.6.1 (commit/2ac2bb560e, go1.25.7, linux/amd64)",
@@ -23,11 +23,11 @@
     "test/k6/lib/config.js": "6fa3b7c3ddea85d3b57ba8d9d5177dbe90e9f361f7a75a4a85952f1d0b5512d6",
     "test/k6/lib/data.js": "ceafb9e77b702c7d413a252ac13ae852c638e863da8f5d528e4dbfd033fec905",
     "test/k6/lib/flows.js": "eb1acc185f16cd050385f12beaef073c73b58a60d1db657293ea8814faf56933",
-    "test/k6/lib/metrics.js": "f95e8cbe9bc6ca62ae0942770f04ce02aa15788a7237bd42495c28cdace267b2",
+    "test/k6/lib/metrics.js": "0702ee948a6b44fc936f703e84cbcf367d81268315966beb5f6cf7b29b89f199",
     "test/k6/lib/workload.mjs": "51d236e7994d55a0dbbb816a6b0157d09a6b39f31899f3cac93a61da8ab2636e",
     "test/k6/performance.js": "0761bd70148070d1d2b99c1842068341ada750fcd29f2805fb4be0694c891372"
   },
   "command": "k6 run --quiet --out json=metrics.json.gz test/k6/performance.js",
   "k6ExitCode": 0,
-  "finishedAt": "2026-12-12T17:02:17.512Z"
+  "finishedAt": "2026-12-12T18:15:43.659Z"
 }
