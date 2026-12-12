@@ -1,0 +1,33 @@
+{
+  "name": "ecommerce-performance-k6",
+  "version": "1.0.0",
+  "description": "Desafio K6: modelos aberto e fechado, dashboard nativo e evidências de SLO na API eCommerce",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "npm run test:api && npm run test:tools",
+    "test:api": "jest --runInBand",
+    "test:tools": "node --test tests/performance-tools.test.cjs",
+    "perf:smoke": "node scripts/run-performance.cjs smoke",
+    "perf:closed": "node scripts/run-performance.cjs closed",
+    "perf:open": "node scripts/run-performance.cjs open",
+    "perf:all": "node scripts/run-performance.cjs all",
+    "verify:api": "node scripts/verify-api.cjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}
