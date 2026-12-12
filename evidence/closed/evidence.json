@@ -1,7 +1,7 @@
 {
-  "runId": "03a84531-5ac7-4143-8cca-8b54dacffefd",
+  "runId": "916b27f1-f5bc-48a1-a5a8-39d6141d43c4",
   "profile": "closed",
-  "startedAt": "2026-12-12T15:51:56.819Z",
+  "startedAt": "2026-12-12T17:01:20.862Z",
   "baseUrl": "http://127.0.0.1:3000",
   "apiCommit": "2aa7a155eaf4d2de665940fcfa5a9d8cfc5e3119",
   "k6Version": "k6 v1.6.1 (commit/2ac2bb560e, go1.25.7, linux/amd64)",
@@ -20,15 +20,16 @@
     "test/k6/data/personas.json": "7da66c8cabd448e80d2c8acbab1223db948c1861123421a281bc79082754359d",
     "test/k6/lib/auth.js": "44ed2bf1d70393ed44f8587dfae1cf0381b40ee7005eee1886017d6fba244fcb",
     "test/k6/lib/client.js": "21f5c14f218f0f3eb7c22be3413e115f953c6171d7d1fd17379e45700e799daa",
-    "test/k6/lib/config.js": "27ee8b3649849e8f2a71fe8657c3a2293c4ececad046acb00ab6278f6b142839",
-    "test/k6/lib/data.js": "7b965bd07a2e09c488be39e921a277db07288512b0473d17a6322c9b5ee5e918",
-    "test/k6/lib/flows.js": "450459ed67c06e39ae963944e24724412181627cf021dae651043c4b0fab932b",
-    "test/k6/lib/metrics.js": "84201ca87bfea02384ea836614a26c2342f9e2e9999255648f066e20bb01ae05",
+    "test/k6/lib/config.js": "6fa3b7c3ddea85d3b57ba8d9d5177dbe90e9f361f7a75a4a85952f1d0b5512d6",
+    "test/k6/lib/data.js": "ceafb9e77b702c7d413a252ac13ae852c638e863da8f5d528e4dbfd033fec905",
+    "test/k6/lib/flows.js": "eb1acc185f16cd050385f12beaef073c73b58a60d1db657293ea8814faf56933",
+    "test/k6/lib/metrics.js": "f95e8cbe9bc6ca62ae0942770f04ce02aa15788a7237bd42495c28cdace267b2",
+    "test/k6/lib/workload.mjs": "51d236e7994d55a0dbbb816a6b0157d09a6b39f31899f3cac93a61da8ab2636e",
     "test/k6/performance.js": "0761bd70148070d1d2b99c1842068341ada750fcd29f2805fb4be0694c891372"
   },
   "command": "k6 run --quiet --out json=metrics.json.gz test/k6/performance.js",
   "k6ExitCode": 0,
-  "finishedAt": "2026-12-12T15:52:53.361Z",
+  "finishedAt": "2026-12-12T17:02:17.512Z",
   "outcome": "passed",
   "quality": {
     "invalidRequestRate": 0,
@@ -42,10 +43,10 @@
     {
       "name": "login",
       "count": 8,
-      "averageMs": 16.25950875,
-      "p95Ms": 21.784492949999997,
-      "minMs": 13.956482,
-      "maxMs": 23.1758,
+      "averageMs": 13.970693249999998,
+      "p95Ms": 14.3712029,
+      "minMs": 13.566064,
+      "maxMs": 14.446539,
       "serverErrors": 0,
       "applicationErrorRate": 0,
       "statuses": {
@@ -53,41 +54,48 @@
       },
       "violatesLatency": false,
       "violatesErrorRate": false,
+      "requestExamples": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:3000/auth/login"
+        }
+      ],
+      "requestExamplesTruncated": false,
       "urls": [
         "http://127.0.0.1:3000/auth/login"
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T12:52:00.336403025-03:00",
+          "timestamp": "2026-12-12T14:01:24.477029626-03:00",
           "method": "POST",
           "url": "http://127.0.0.1:3000/auth/login",
           "status": 200,
-          "durationMs": 15.367101
+          "durationMs": 14.446539
         },
         {
-          "timestamp": "2026-12-12T12:52:03.666490278-03:00",
+          "timestamp": "2026-12-12T14:01:27.81066288-03:00",
           "method": "POST",
           "url": "http://127.0.0.1:3000/auth/login",
           "status": 200,
-          "durationMs": 14.125559
+          "durationMs": 14.179831
         }
       ],
       "errorExamples": [],
       "worstExample": {
-        "timestamp": "2026-12-12T12:52:22.016402038-03:00",
+        "timestamp": "2026-12-12T14:01:24.477029626-03:00",
         "method": "POST",
         "url": "http://127.0.0.1:3000/auth/login",
         "status": 200,
-        "durationMs": 23.1758
+        "durationMs": 14.446539
       }
     },
     {
       "name": "orders",
       "count": 179,
-      "averageMs": 51.38213565363129,
-      "p95Ms": 52.6439848,
-      "minMs": 49.770849,
-      "maxMs": 63.918512,
+      "averageMs": 51.240208949720675,
+      "p95Ms": 52.0250615,
+      "minMs": 49.969519,
+      "maxMs": 59.006733,
       "serverErrors": 0,
       "applicationErrorRate": 0,
       "statuses": {
@@ -95,41 +103,48 @@
       },
       "violatesLatency": false,
       "violatesErrorRate": false,
+      "requestExamples": [
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/orders"
+        }
+      ],
+      "requestExamplesTruncated": false,
       "urls": [
         "http://127.0.0.1:3000/orders"
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T12:52:01.496200569-03:00",
+          "timestamp": "2026-12-12T14:01:25.63733895-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/orders",
           "status": 200,
-          "durationMs": 52.701255
+          "durationMs": 53.080139
         },
         {
-          "timestamp": "2026-12-12T12:52:03.157298315-03:00",
+          "timestamp": "2026-12-12T14:01:27.295546775-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/orders",
           "status": 200,
-          "durationMs": 51.56951
+          "durationMs": 51.422741
         }
       ],
       "errorExamples": [],
       "worstExample": {
-        "timestamp": "2026-12-12T12:52:45.319528838-03:00",
+        "timestamp": "2026-12-12T14:02:04.509410304-03:00",
         "method": "GET",
         "url": "http://127.0.0.1:3000/orders",
         "status": 200,
-        "durationMs": 63.918512
+        "durationMs": 59.006733
       }
     },
     {
       "name": "products",
       "count": 179,
-      "averageMs": 51.19157606145254,
-      "p95Ms": 53.0407491,
-      "minMs": 49.710793,
-      "maxMs": 58.852509,
+      "averageMs": 51.27840784357541,
+      "p95Ms": 52.56077,
+      "minMs": 49.871675,
+      "maxMs": 59.768454,
       "serverErrors": 0,
       "applicationErrorRate": 0,
       "statuses": {
@@ -137,6 +152,29 @@
       },
       "violatesLatency": false,
       "violatesErrorRate": false,
+      "requestExamples": [
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/products?search=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/products?search=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/products?search=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/products?search=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/products?search=Monitor&category=Books&minPrice=0&maxPrice=10000&page=1&limit=10"
+        }
+      ],
+      "requestExamplesTruncated": false,
       "urls": [
         "http://127.0.0.1:3000/products?search=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
         "http://127.0.0.1:3000/products?search=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10",
@@ -146,36 +184,36 @@
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T12:52:00.389084304-03:00",
+          "timestamp": "2026-12-12T14:01:24.529789737-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/products?search=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 52.421006
+          "durationMs": 52.500339
         },
         {
-          "timestamp": "2026-12-12T12:52:02.052415975-03:00",
+          "timestamp": "2026-12-12T14:01:26.190480356-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/products?search=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 54.772083
+          "durationMs": 51.677666
         }
       ],
       "errorExamples": [],
       "worstExample": {
-        "timestamp": "2026-12-12T12:52:03.717441891-03:00",
+        "timestamp": "2026-12-12T14:02:10.660139243-03:00",
         "method": "GET",
         "url": "http://127.0.0.1:3000/products?search=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10",
         "status": 200,
-        "durationMs": 58.852509
+        "durationMs": 59.768454
       }
     },
     {
       "name": "register",
       "count": 8,
-      "averageMs": 16.350546625,
-      "p95Ms": 21.147916349999996,
-      "minMs": 14.343691,
-      "maxMs": 22.809016,
+      "averageMs": 14.840811,
+      "p95Ms": 15.874199149999999,
+      "minMs": 14.184148,
+      "maxMs": 16.093646,
       "serverErrors": 0,
       "applicationErrorRate": 0,
       "statuses": {
@@ -183,41 +221,48 @@
       },
       "violatesLatency": false,
       "violatesErrorRate": false,
+      "requestExamples": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:3000/auth/register"
+        }
+      ],
+      "requestExamplesTruncated": false,
       "urls": [
         "http://127.0.0.1:3000/auth/register"
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T12:52:00.320697653-03:00",
+          "timestamp": "2026-12-12T14:01:24.462128631-03:00",
           "method": "POST",
           "url": "http://127.0.0.1:3000/auth/register",
           "status": 201,
-          "durationMs": 18.063017
+          "durationMs": 15.466655
         },
         {
-          "timestamp": "2026-12-12T12:52:03.652116033-03:00",
+          "timestamp": "2026-12-12T14:01:27.796272581-03:00",
           "method": "POST",
           "url": "http://127.0.0.1:3000/auth/register",
           "status": 201,
-          "durationMs": 14.917976
+          "durationMs": 15.136896
         }
       ],
       "errorExamples": [],
       "worstExample": {
-        "timestamp": "2026-12-12T12:52:21.992862138-03:00",
+        "timestamp": "2026-12-12T14:01:43.129469516-03:00",
         "method": "POST",
         "url": "http://127.0.0.1:3000/auth/register",
         "status": 201,
-        "durationMs": 22.809016
+        "durationMs": 16.093646
       }
     },
     {
       "name": "search",
       "count": 179,
-      "averageMs": 51.08845539106145,
-      "p95Ms": 52.1731783,
-      "minMs": 49.655471,
-      "maxMs": 55.75067,
+      "averageMs": 51.23325403351954,
+      "p95Ms": 52.157059,
+      "minMs": 49.800006,
+      "maxMs": 54.942808,
       "serverErrors": 0,
       "applicationErrorRate": 0,
       "statuses": {
@@ -225,39 +270,67 @@
       },
       "violatesLatency": false,
       "violatesErrorRate": false,
+      "requestExamples": [
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/search/products?q=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/search/products?q=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/search/products?q=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/search/products?q=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/search/products?q=Monitor&category=Books&minPrice=0&maxPrice=10000&page=1&limit=10"
+        }
+      ],
+      "requestExamplesTruncated": false,
       "urls": [
         "http://127.0.0.1:3000/search/products?q=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
         "http://127.0.0.1:3000/search/products?q=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10",
-        "http://127.0.0.1:3000/search/products?q=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10",
         "http://127.0.0.1:3000/search/products?q=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10",
+        "http://127.0.0.1:3000/search/products?q=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10",
         "http://127.0.0.1:3000/search/products?q=Monitor&category=Books&minPrice=0&maxPrice=10000&page=1&limit=10"
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T12:52:00.9428718-03:00",
+          "timestamp": "2026-12-12T14:01:25.083153576-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/search/products?q=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 52.276335
+          "durationMs": 52.154878
         },
         {
-          "timestamp": "2026-12-12T12:52:02.60453253-03:00",
+          "timestamp": "2026-12-12T14:01:26.74314546-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/search/products?q=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 51.57554
+          "durationMs": 51.540264
         }
       ],
       "errorExamples": [],
       "worstExample": {
-        "timestamp": "2026-12-12T12:52:31.205959573-03:00",
+        "timestamp": "2026-12-12T14:02:06.636279925-03:00",
         "method": "GET",
         "url": "http://127.0.0.1:3000/search/products?q=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10",
         "status": 200,
-        "durationMs": 55.75067
+        "durationMs": 54.942808
       }
     }
   ],
   "failedThresholds": [],
-  "bonusEndpoints": []
+  "bonusEndpoints": [],
+  "analysis": {
+    "durationAggregation": "streaming; nenhuma lista de durações é armazenada",
+    "p95Source": "summary.json, endpoint e phase=load",
+    "requestExamplesLimit": 25
+  }
 }
