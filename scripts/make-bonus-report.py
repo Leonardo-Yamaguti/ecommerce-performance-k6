@@ -1,4 +1,4 @@
-"""Gera o PDF de bônus a partir de evidence.json real (dependências opcionais)."""
+"""Gera o relatório de performance a partir de evidence.json (dependências opcionais)."""
 import json
 import pathlib
 import sys
@@ -22,7 +22,7 @@ source = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'evidence/op
 out = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else root / 'evidence/Relatorio_Bonus_K6.pdf'
 d = json.loads(source.read_text())
 rows = [e for e in d['endpoints'] if e['name'] in ['orders', 'products', 'search']]
-assert len(d['bonusEndpoints']) >= 2, 'Execução não demonstrou o bônus'
+assert len(d['bonusEndpoints']) >= 2, 'São necessários pelo menos dois endpoints com SLO violado'
 assert d['outcome'] == 'slo_violated'
 assert not any(d['quality'][k] for k in ['invalidRequestRate', 'transportErrorRate', 'contractErrorRate', 'droppedIterations'])
 fmt = lambda value, n=2: f'{value:,.{n}f}'.replace(',', '_').replace('.', ',').replace('_', '.')
@@ -82,16 +82,16 @@ def table(data, widths, header=True):
 
 width=A4[0]-84
 story=[]
-story += [P('K6 | Evidências de performance', 'TitleK6'), P('Desafio eCommerce - comprovação do bônus', 'LeadK6'), P('<b>Autor:</b> Leonardo Alan Yamaguti da Silva<br/><b>Repositório:</b> github.com/Leonardo-Yamaguti/ecommerce-performance-k6', 'SmallK6')]
+story += [P('K6 | Evidências de performance', 'TitleK6'), P('API eCommerce - análise de duração e erros', 'LeadK6'), P('<b>Autor:</b> Leonardo Alan Yamaguti da Silva<br/><b>Repositório:</b> github.com/Leonardo-Yamaguti/ecommerce-performance-k6', 'SmallK6')]
 start = datetime.fromisoformat(d['startedAt'].replace('Z','+00:00')).astimezone(ZoneInfo('America/Sao_Paulo'))
 story += [P(f'<b>Execução real:</b> {start:%d/%m/%Y às %H:%M:%S} (São Paulo). Perfil aberto, 60 s de carga com rampup, patamar de 90 req/s e rampdown. O resultado foi <b>reprovado pelos SLOs da API</b>, com exit code real <b>{d["k6ExitCode"]}</b>.')]
 story += [P('Três endpoints ultrapassaram os limites', 'H2K6')]
 header=['Endpoint / método','Amostras','Média<br/>(ms)','p95<br/>(ms)','HTTP<br/>5xx','Erros<br/>5xx (%)']
 values=[header]+[[f'GET /{e["name"] if e["name"]!="search" else "search/products"}',e['count'],fmt(e['averageMs']),fmt(e['p95Ms']),e['serverErrors'],fmt(e['applicationErrorRate']*100)] for e in rows]
 story += [table(values,[149,63,75,75,65,width-427]),Spacer(1,10),Image(str(chart),width=width,height=width*0.31)]
-story += [P('<b>Critério do enunciado:</b> duração média até 400 ms e taxa de erros da aplicação até 1%, por endpoint. Produtos e busca violaram latência; pedidos violou erros. O p95 apenas complementa a análise.')]
+story += [P('<b>SLOs avaliados:</b> duração média até 400 ms e taxa de erros da aplicação até 1%, por endpoint. Produtos e busca violaram latência; pedidos violou erros. O p95 apenas complementa a análise.')]
 story += [P('Integridade da execução', 'H2K6'), P(f'<b>Zero</b> requests inválidas (4xx), falhas de transporte, contratos inesperados e iterações descartadas. Foram {d["quality"]["checksPassed"]} checks aprovados e {d["quality"]["checksFailed"]} reprovados nas respostas 503. Cada resposta 503 reprova dois checks: status esperado e contrato de sucesso.')]
-story += [P('A API foi executada localmente e reiniciada antes deste perfil. A carga aberta fez uma request por iteração. Os dados de setup foram excluídos da tabela. Não houve retry, envio intencional de requisições inválidas nem redução dos limites para produzir o bônus.', 'SmallK6')]
+story += [P('A API foi executada localmente e reiniciada antes deste perfil. A carga aberta fez uma request por iteração, com dados válidos e sem retry. A tabela considera todas as respostas da fase de carga e exclui as requests de setup.', 'SmallK6')]
 story.append(PageBreak())
 story += [P('Requests e evidências observadas', 'TitleK6'), P('As consultas são válidas; o token de pedidos vem do login real em setup().', 'LeadK6')]
 for name, title in [('products','1. Catálogo de produtos'),('search','2. Busca de produtos'),('orders','3. Consulta de pedidos')]:
@@ -102,8 +102,8 @@ for name, title in [('products','1. Catálogo de produtos'),('search','2. Busca 
     problem = f'Média {fmt(e["averageMs"])} ms > 400 ms.' if e['violatesLatency'] else f'{e["serverErrors"]}/{e["count"]} respostas 503 = {fmt(e["applicationErrorRate"]*100)}% > 1%.'
     story += [P(f'<b>Resultado:</b> {problem} Distribuição HTTP: {escape(json.dumps(e["statuses"]))}.')]
     story += [P(f'<b>Ponto bruto real:</b> {escape(sample["timestamp"])}; HTTP {sample["status"]}; duração {fmt(sample["durationMs"])} ms. A média acima usa todas as {e["count"]} amostras, não apenas esse exemplo.', 'SmallK6')]
-story += [P('Por que não são erros causados pelo teste', 'H2K6'),P('GET /orders não exige pedido existente: uma lista vazia é resposta válida. O usuário administrador é autenticado por POST /auth/login e o JWT é validado em GET /auth/me antes da carga. Produtos e buscas usam termos/categorias existentes da massa externa. Nenhum endpoint retornou 4xx na execução.')]
-story += [P('A taxa de erro considera exclusivamente status HTTP de 500 a 599. Status 0, 4xx e contratos de sucesso inválidos têm métricas próprias e invalidam a execução para a classificação automática do bônus. Falhas de setup também reprovam o teste.')]
+story += [P('Validade das requisições', 'H2K6'),P('GET /orders não exige pedido existente: uma lista vazia é resposta válida. O usuário administrador é autenticado por POST /auth/login e o JWT é validado em GET /auth/me antes da carga. Produtos e buscas usam termos/categorias existentes da massa externa. Nenhum endpoint retornou 4xx na execução.')]
+story += [P('A taxa de erro considera exclusivamente status HTTP de 500 a 599. Status 0, 4xx e contratos de sucesso inválidos têm métricas próprias e invalidam o diagnóstico exclusivo de performance. Falhas de setup também reprovam o teste.')]
 story.append(PageBreak())
 story += [P('Rastreabilidade e reprodução', 'TitleK6'), P('Código original preservado e resultados conferidos em duas fontes.', 'LeadK6')]
 story += [P('Ambiente e identificação', 'H2K6'), P(f'<b>Ferramenta:</b> {escape(d["k6Version"])}<br/><b>Node:</b> {escape(d["nodeVersion"])}<br/><b>Ambiente visível:</b> {escape(d["platform"])}<br/><b>Run ID:</b> {escape(d["runId"])}<br/><b>Commit da API:</b> {escape(d["apiCommit"])}','SmallK6')]
@@ -114,7 +114,7 @@ story.append(PageBreak())
 story += [P('Reprodução e arquivos', 'TitleK6'),P('Como conferir os números', 'H2K6'),P('O analisador recalcula amostras, médias e taxas de 5xx por streaming a partir de metrics.json.gz e confere esses valores no resumo nativo. O p95 vem do summary.json filtrado por endpoint e phase=load, evitando armazenar todas as durações. Métricas ausentes ou divergentes interrompem a análise. evidence.json guarda a distribuição HTTP e exemplos reais.')]
 story += [code('npm ci\nnpm test\nnpm run verify:api\nnpm run perf:all')]
 story += [P('Instale Node 22+ e k6 1.6.1 antes. O runner inicia a API local, gera reports/ e encerra o servidor. O perfil aberto pode retornar 99: isso preserva a reprovação por SLO. O erro da API é aleatório; valores exatos variam entre execuções. Smoke e carga fechada de controle passaram com todos os thresholds.', 'SmallK6')]
-story += [P('Arquivos de comprovação', 'H2K6'),P('evidence/open/dashboard.html: web dashboard nativo do k6.<br/>evidence/open/summary.json e metrics.json.gz: agregados e pontos brutos.<br/>evidence/open/evidence.md e evidence.json: cálculo e requests exemplificadas.<br/>evidence/open/run.json, k6.log e api.log: identificação e logs.<br/>evidence/closed/ e evidence/smoke/: execuções de controle.<br/>README.md: explicação de todos os 13 conceitos exigidos.', 'SmallK6')]
+story += [P('Arquivos de comprovação', 'H2K6'),P('evidence/open/dashboard.html: web dashboard nativo do k6.<br/>evidence/open/summary.json e metrics.json.gz: agregados e pontos brutos.<br/>evidence/open/evidence.md e evidence.json: cálculo e requests exemplificadas.<br/>evidence/open/run.json, k6.log e api.log: identificação e logs.<br/>evidence/closed/ e evidence/smoke/: execuções de controle.<br/>README.md: arquitetura, conceitos aplicados e configuração dos testes.', 'SmallK6')]
 story += [P('Este resultado comprova violações no laboratório e no perfil descrito. Não permite inferir capacidade ou comportamento de uma instalação de produção.', 'SmallK6')]
 
 def page(canvas, doc):

@@ -30,8 +30,8 @@ const route = endpoint => `${endpoint.requestExamples[0].method} ${new URL(endpo
 function renderStepSummary(evidence) {
   const description = {
     passed: 'Aprovado: checks e thresholds atendidos.',
-    slo_violated: 'SLOs da API reprovados. As violações foram preservadas; consulte as evidências do bônus.',
-    test_failed: 'Execução inválida ou falha funcional: investigar antes de usar como evidência.',
+    slo_violated: 'SLOs da API reprovados: limites de duração ou erros da aplicação excedidos.',
+    test_failed: 'Execução inválida ou falha funcional; diagnóstico de SLO indisponível.',
   }[evidence.outcome];
   const q = evidence.quality;
   return [
@@ -41,9 +41,9 @@ function renderStepSummary(evidence) {
     '|---|---:|---:|---:|---:|',
     ...evidence.endpoints.map(e => `| ${route(e)} | ${e.count} | ${format(e.averageMs)} | ${format(e.p95Ms)} | ${format(e.applicationErrorRate * 100)}% |`), '',
     `4xx: ${format(q.invalidRequestRate * 100)}%; transporte: ${format(q.transportErrorRate * 100)}%; contrato: ${format(q.contractErrorRate * 100)}%; dropped_iterations: ${q.droppedIterations}.`,
-    `Checks aprovados/reprovados: ${q.checksPassed}/${q.checksFailed}. Endpoints elegíveis ao bônus: ${evidence.bonusEndpoints.join(', ') || 'nenhum'}.`,
+    `Checks aprovados/reprovados: ${q.checksPassed}/${q.checksFailed}. Endpoints com SLO violado e >=100 amostras válidas: ${evidence.bonusEndpoints.join(', ') || 'nenhum'}.`,
     'Médias e erros conferidos nos pontos brutos; p95 extraído do resumo nativo, somente phase=load.',
-    'Baixe os artefatos do job para abrir os dashboards e consultar os JSON/GZip completos.', '',
+    'Artefatos da execução: dashboards HTML, resumos JSON e pontos brutos GZip.', '',
   ].join('\n');
 }
 
@@ -168,7 +168,7 @@ async function analyze(directory, metadata) {
     '## Validade da medição', '',
     `- 4xx: ${format(quality.invalidRequestRate * 100)}%; transporte: ${format(quality.transportErrorRate * 100)}%; contrato: ${format(quality.contractErrorRate * 100)}%; dropped_iterations: ${quality.droppedIterations}.`,
     `- Checks aprovados: ${quality.checksPassed}; reprovados: ${quality.checksFailed}. HTTP 503 reprova os checks de sucesso.`,
-    '- Nenhuma request negativa intencional foi enviada. 4xx e falhas de transporte não contam para o bônus.',
+    '- As requisições usam dados válidos. Respostas 4xx e falhas de transporte são classificadas separadamente dos erros da aplicação.',
     '- Média = soma de durações / requests. Erros = respostas HTTP 5xx / requests do endpoint, incluindo todas as respostas e excluindo setup.',
     '- Contagens, médias e erros são recalculados por streaming e conferidos com os agregados nativos. O p95 vem do resumo nativo por endpoint/phase=load; não se armazena uma lista com todas as durações.',
     '- Métricas obrigatórias ausentes, amostras incompletas ou divergências interrompem a análise.',
@@ -183,7 +183,7 @@ async function analyze(directory, metadata) {
     ]),
     '## Conclusão e reprodução', '',
     `Endpoints válidos com >=100 amostras e SLO violado: **${findings.map(e => e.name).join(', ') || 'nenhum'}**.`,
-    'SLOs do enunciado: média <=400 ms e erros da aplicação <=1%. p95 é complementar.',
+    'SLOs avaliados: média <=400 ms e erros da aplicação <=1%. p95 é complementar.',
     `Execute \`npm ci\` e \`npm run perf:${metadata.profile}\`, com Node 22+ e k6 1.6.1.`,
     'Arquivos: dashboard.html (nativo), summary.json, metrics.json.gz, evidence.json, run.json, k6.log e api.log.',
     'O erro da API é probabilístico. Exit code 99 e thresholds reprovados são preservados.', '',

@@ -115,7 +115,7 @@ async function run(profile) {
     if (!fs.existsSync(path.join(directory, 'dashboard.html'))) throw new Error('Dashboard HTML não foi exportado');
     if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, renderStepSummary(evidence));
     fs.writeFileSync(path.join(root, 'reports', 'latest.json'), JSON.stringify({ directory: path.relative(root, directory), outcome: evidence.outcome }, null, 2) + '\n');
-    console.log(`Resultado: ${evidence.outcome}; bônus: ${evidence.bonusEndpoints.join(', ') || 'nenhum'}; exit code: ${metadata.k6ExitCode}`);
+    console.log(`Resultado: ${evidence.outcome}; endpoints com SLO violado: ${evidence.bonusEndpoints.join(', ') || 'nenhum'}; exit code: ${metadata.k6ExitCode}`);
     return evidence.outcome === 'test_failed' ? (metadata.k6ExitCode || 1) : metadata.k6ExitCode;
   } finally {
     await stop(k6Child); await stop(apiChild); apiLog.end();
