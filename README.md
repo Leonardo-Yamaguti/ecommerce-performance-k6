@@ -21,7 +21,7 @@ Para executar os três perfis em sequência, utilize `npm run perf:all`.
 
 Os comandos `perf:*` iniciam a API local, aguardam sua disponibilidade, executam o K6 e encerram o servidor. Não execute `npm start` antes deles. Caso a porta 3000 esteja ocupada, altere `BASE_URL` no `.env` para outra porta local. A API usa dados em memória e é reiniciada entre os perfis; não exige banco de dados ou serviço externo.
 
-## Aplicação dos conceitos exigidos
+## Conceitos aplicados
 
 | Conceito | Local no código | Aplicação |
 |---|---|---|
@@ -58,14 +58,14 @@ Para personalizar a execução, copie `.env.example` para `.env`. Os padrões pe
 | `CLOSED_VUS` / `THINK_TIME` | `8` / `0.5` segundo |
 | `ARRIVAL_RATE` | `90` iterações/s |
 | `PREALLOCATED_VUS` / `MAX_VUS` | `200` / `300` |
-| `SLO_AVG_MS` / `SLO_ERROR_RATE` | `400` / `0.01` (limites do enunciado) |
+| `SLO_AVG_MS` / `SLO_ERROR_RATE` | `400` / `0.01` (SLOs de duração e erros) |
 | `K6_BIN` | `k6`; aceita o caminho completo do executável |
 
-## Dashboard, resultados e bônus
+## Dashboard e resultados
 
 Cada execução gera uma pasta em `reports/` contendo o web dashboard HTML nativo do K6 (`dashboard.html`), o resumo de thresholds (`summary.json`), os pontos brutos (`metrics.json.gz`), as métricas por endpoint (`evidence.json` e `evidence.md`), a identificação da execução (`run.json`) e os logs.
 
-O dashboard é exportado com `K6_WEB_DASHBOARD=true` e `K6_WEB_DASHBOARD_EXPORT` e pode ser aberto no navegador. As evidências selecionadas estão em [`evidence/`](evidence/), incluindo os três perfis e o [documento do bônus](evidence/Relatorio_Bonus_K6.pdf).
+O dashboard é exportado com `K6_WEB_DASHBOARD=true` e `K6_WEB_DASHBOARD_EXPORT` e pode ser aberto no navegador. As evidências selecionadas estão em [`evidence/`](evidence/), incluindo os três perfis e o [relatório de performance](evidence/Relatorio_Bonus_K6.pdf).
 
 Na execução aberta selecionada, foram encontrados três endpoints acima dos SLOs de média até 400 ms e erros da aplicação até 1%:
 
@@ -79,14 +79,10 @@ O documento apresenta as requests, os trechos de código, as métricas e as inst
 
 Smoke e modelo fechado passaram nos checks e thresholds. O modelo aberto termina com **código 99**, pois os thresholds identificam as violações de SLO da API. Esse resultado é a evidência do problema de performance. Os valores podem variar entre execuções devido ao comportamento probabilístico dos erros da API.
 
-## GitHub Actions e entrega
+## Integração contínua
 
 O workflow de validação executa os testes funcionais, os testes do analisador, a verificação da API e o smoke a cada push ou pull request. O workflow de carga permite executar os perfis manualmente e publica os relatórios mesmo quando um SLO é violado. Não exige secrets.
 
-Arquivos para entrega:
+## API utilizada
 
-1. [URL do repositório](https://github.com/Leonardo-Yamaguti/ecommerce-performance-k6).
-2. [Web dashboard HTML da execução aberta](evidence/open/dashboard.html).
-3. [Documento PDF com as evidências do bônus](evidence/Relatorio_Bonus_K6.pdf).
-
-A API original foi preservada; sua origem e os hashes dos arquivos estão em [`docs/api-origin.json`](docs/api-origin.json). Para executar a partir do ZIP, extraia o projeto e siga os mesmos comandos. A pasta `node_modules` não integra a entrega.
+A API original foi preservada; sua origem e os hashes dos arquivos estão em [`docs/api-origin.json`](docs/api-origin.json).
