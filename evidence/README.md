@@ -1,11 +1,11 @@
-# Evidências selecionadas para entrega
+# Evidências de execução
 
-Execuções reais de 12/12/2026 com os arquivos de teste entregues. `selection.json` identifica os perfis; cada `run.json` contém configuração, versões e hashes dos testes.
+Execuções reais de 12/12/2026. `selection.json` identifica os perfis; cada `run.json` contém configuração, versões e hashes dos testes.
 
-## Arquivos de entrega
+## Arquivos de evidências
 
-- [Documento de bônus em PDF](Relatorio_Bonus_K6.pdf)
-- [Web dashboard HTML nativo do K6](open/dashboard.html) - baixe para abrir no navegador
+- [Relatório de performance em PDF](Relatorio_Bonus_K6.pdf)
+- [Web dashboard HTML nativo do K6](open/dashboard.html)
 - [Relatório detalhado das requests](open/evidence.md)
 - [Métricas calculadas e exemplos](open/evidence.json)
 - [Resumo nativo K6](open/summary.json)
