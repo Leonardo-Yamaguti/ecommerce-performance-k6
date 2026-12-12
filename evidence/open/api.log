@@ -1,610 +1,627 @@
 E-commerce Performance Lab API disponível em http://localhost:3000
-[2026-12-12T15:53:04.218Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:29.141Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:04.368Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:30.119Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:04.514Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:31.853Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processTimers (node:internal/timers:615:9)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:05.927Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:32.304Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:06.267Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:32.648Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:06.593Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:32.816Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:08.139Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:32.899Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:08.572Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:33.617Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:08.740Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:33.694Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:09.148Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:34.070Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:09.306Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:34.434Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:09.542Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:34.995Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:09.618Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:35.199Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:09.770Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:35.333Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:09.919Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:35.530Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:10.067Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:35.596Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:10.286Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:35.661Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:10.642Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:35.725Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:10.781Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:35.918Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:11.123Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:36.600Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:11.389Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:36.660Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:11.454Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:37.133Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:11.649Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:37.250Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:11.713Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:37.479Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:12.218Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:37.648Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:12.279Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:37.705Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:12.402Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:37.927Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:12.644Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:38.037Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:12.882Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:38.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:12.999Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:38.371Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:13.174Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:38.816Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:13.230Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:39.093Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:13.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:39.150Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.073Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:39.204Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.129Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:39.371Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.184Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:39.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.295Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:39.816Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.406Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:39.926Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:40.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.850Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:40.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:14.962Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:40.704Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:15.462Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:40.760Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:15.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:40.926Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:15.962Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:41.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:16.017Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:41.371Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:16.294Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:41.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:16.684Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:41.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:17.183Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:41.927Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:17.572Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:42.093Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:18.016Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:42.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:18.072Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:43.037Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:18.184Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:43.094Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:18.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:43.205Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:18.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:43.372Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:19.017Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:43.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:19.072Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:44.038Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:19.183Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:44.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:19.240Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:44.871Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:19.350Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:44.926Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:19.406Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:44.983Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:19.516Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:45.038Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:20.128Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:45.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:20.462Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:45.316Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:20.851Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:45.371Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:21.240Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:45.706Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:21.350Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:46.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:21.740Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:46.316Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:22.017Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:46.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:22.072Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:46.760Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:22.128Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.371Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:22.184Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.427Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:22.683Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.483Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:22.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:22.794Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.594Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:23.239Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:23.350Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.760Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:23.461Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.815Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:23.573Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.871Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:23.906Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:47.926Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:24.016Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:48.093Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:24.573Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:48.148Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:24.628Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:48.316Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:24.685Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:48.482Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.072Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:48.537Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.128Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:49.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.240Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:49.316Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.462Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:49.372Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.517Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:49.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.573Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:49.704Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.684Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:49.759Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.905Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:49.815Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:25.961Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.037Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:26.017Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.093Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:26.184Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.204Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:26.239Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:26.462Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.316Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:26.517Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.426Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:26.628Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.483Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:26.850Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:27.295Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:50.926Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:27.462Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:51.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:27.629Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:51.205Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:27.684Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:52.038Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:27.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:52.093Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:27.851Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:52.261Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:28.017Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:52.316Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:28.350Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:52.482Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:28.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:52.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:28.849Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:52.982Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:28.907Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:53.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:29.073Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:53.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:29.573Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:53.761Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:29.905Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:53.983Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:30.128Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:54.094Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:30.684Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:54.204Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:30.850Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:54.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:31.073Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:54.705Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:31.183Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:55.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:31.239Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:55.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:31.406Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:55.482Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:31.517Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:56.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:31.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:56.427Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:31.961Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:56.483Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:32.018Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:56.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:32.405Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:56.816Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:32.461Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:57.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:32.794Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:57.259Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:33.406Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:57.371Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:33.462Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:57.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:33.850Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:57.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:33.906Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:58.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:33.961Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:58.316Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:34.406Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:58.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:34.573Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:58.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:34.850Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:58.872Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:35.183Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:58.982Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:35.351Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:59.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:35.684Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:59.816Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:35.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:02:59.983Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:36.295Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.038Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:36.351Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.093Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:36.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:36.906Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.261Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:36.962Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.372Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.128Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.482Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.184Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.594Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.406Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.462Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:00.927Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.629Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.038Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.372Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:37.962Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:38.128Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.594Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:38.239Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.705Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:38.629Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.816Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:38.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:01.983Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:38.850Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:02.038Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:39.073Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:02.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:39.295Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:02.760Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:39.740Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:02.927Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:39.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:03.372Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:40.295Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:03.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:40.349Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:03.870Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:40.461Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:03.927Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:40.572Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:04.149Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:40.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:04.205Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:40.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:04.370Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:41.129Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:04.481Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:41.184Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:04.594Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:41.295Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:04.926Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:41.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:05.374Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:41.906Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:05.594Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:41.961Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:05.705Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:42.073Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:05.926Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:42.128Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:05.983Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:42.239Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:06.150Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:42.295Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:06.205Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:42.349Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:06.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:42.684Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:06.593Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:42.906Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:06.649Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:43.017Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:06.927Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:43.351Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:07.094Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:43.739Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:07.205Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:44.021Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:07.260Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:44.488Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:07.538Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:44.550Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:07.815Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:44.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:07.871Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:44.857Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:08.097Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:44.920Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:08.271Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:45.176Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:08.388Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:45.506Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:08.447Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:45.712Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:08.934Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:46.065Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:08.997Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:46.285Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:09.124Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:46.513Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:09.188Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:46.668Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:09.318Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:47.156Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:09.383Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:47.683Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:09.582Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:48.063Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:09.858Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:48.162Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:10.142Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:48.795Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:10.513Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:50.089Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:10.589Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
-[2026-12-12T15:53:50.406Z] Error: Falha temporária ao processar a solicitação
+[2026-12-12T17:03:10.824Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
+    at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
+[2026-12-12T17:03:11.065Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
+    at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
+[2026-12-12T17:03:11.318Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
+    at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
+[2026-12-12T17:03:11.491Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
+    at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
+[2026-12-12T17:03:12.139Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
+    at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
+[2026-12-12T17:03:14.320Z] Error: Falha temporária ao processar a solicitação
     at applyProfile (/workspace/scratch/23c37c948649/ecommerce-performance-k6/src/utils/performance.js:10:52)
     at async /workspace/scratch/23c37c948649/ecommerce-performance-k6/src/app.js:52:50
