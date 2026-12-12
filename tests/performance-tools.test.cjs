@@ -73,7 +73,7 @@ test('agrega médias, amostras, p95 nativo e escreve POST real nos relatórios',
   assert.doesNotMatch(md, /GET http:\/\/127\.0\.0\.1:3000\/auth\//);
 });
 
-test('comprova três endpoints do bônus com >=100 amostras válidas', async t => {
+test('identifica três endpoints com SLO violado e >=100 amostras válidas', async t => {
   const e = await fixture(t, load(), 'open').analyze();
   assert.equal(e.outcome, 'slo_violated');
   assert.deepEqual(e.bonusEndpoints, ['orders', 'products', 'search']);
@@ -81,7 +81,7 @@ test('comprova três endpoints do bônus com >=100 amostras válidas', async t =
 });
 
 for (const [label, status, contract] of [['4xx', 400, 1], ['transporte', 0, 0], ['contrato', 200, 1]]) {
-  test(`${label} invalida a execução e não produz falso bônus`, async t => {
+  test(`${label} invalida o diagnóstico exclusivo de SLO`, async t => {
     const records = load(); records[0] = record('products', 600, status, { contract });
     const e = await fixture(t, records, 'open').analyze();
     assert.equal(e.outcome, 'test_failed'); assert.deepEqual(e.bonusEndpoints, []);
