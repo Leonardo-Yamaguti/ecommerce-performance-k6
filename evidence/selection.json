@@ -1,0 +1,47 @@
+{
+  "smoke": {
+    "source": "reports/2026-12-12T15-51-44-882Z_smoke",
+    "runId": "86355be2-e92e-4e39-83b0-f150b3daade8",
+    "outcome": "passed",
+    "k6ExitCode": 0,
+    "requestsLoad": 23,
+    "quality": {
+      "invalidRequestRate": 0,
+      "transportErrorRate": 0,
+      "contractErrorRate": 0,
+      "droppedIterations": 0,
+      "checksPassed": 52,
+      "checksFailed": 0
+    }
+  },
+  "closed": {
+    "source": "reports/2026-12-12T15-51-56-819Z_closed",
+    "runId": "03a84531-5ac7-4143-8cca-8b54dacffefd",
+    "outcome": "passed",
+    "k6ExitCode": 0,
+    "requestsLoad": 553,
+    "quality": {
+      "invalidRequestRate": 0,
+      "transportErrorRate": 0,
+      "contractErrorRate": 0,
+      "droppedIterations": 0,
+      "checksPassed": 1112,
+      "checksFailed": 0
+    }
+  },
+  "open": {
+    "source": "reports/2026-12-12T15-52-53-384Z_open",
+    "runId": "906210e2-e60f-4fb5-b9f1-6130dc4908ec",
+    "outcome": "slo_violated",
+    "k6ExitCode": 99,
+    "requestsLoad": 3899,
+    "quality": {
+      "invalidRequestRate": 0,
+      "transportErrorRate": 0,
+      "contractErrorRate": 0,
+      "droppedIterations": 0,
+      "checksPassed": 7398,
+      "checksFailed": 406
+    }
+  }
+}
