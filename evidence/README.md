@@ -15,11 +15,11 @@ Execuções reais de 12/12/2026. `selection.json` identifica os perfis; cada `ru
 
 | Endpoint | Requests | Média (ms) | HTTP 5xx | Erros 5xx |
 |---|---:|---:|---:|---:|
-| GET /orders | 779 | 50,73 | 208 | 26,70% |
-| GET /products | 1560 | 704,38 | 0 | 0,00% |
-| GET /search/products | 1560 | 1713,08 | 0 | 0,00% |
+| GET /orders | 779 | 50,61 | 198 | 25,42% |
+| GET /products | 1.560 | 703,90 | 0 | 0,00% |
+| GET /search/products | 1.560 | 1.711,69 | 0 | 0,00% |
 
-Os SLOs do enunciado são média até 400 ms e erros da aplicação até 1%. Três endpoints violaram os limites. Houve zero 4xx, falhas de transporte, contratos inesperados e iterações descartadas. A reprovação (exit code 99) foi preservada.
+Os SLOs avaliados são média até 400 ms e erros da aplicação até 1%. Três endpoints violaram os limites. Houve zero 4xx, falhas de transporte, contratos inesperados e iterações descartadas. A reprovação (exit code 99) foi preservada.
 
 Todas as cinco personas foram utilizadas nas consultas de produtos e buscas, mantendo o mix 40/40/20 e uma request por iteração. Contagens, médias e taxas de erro são recalculadas por streaming e conferidas no resumo nativo. O p95 é obtido do resumo nativo por endpoint e phase=load.
 

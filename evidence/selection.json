@@ -1,7 +1,7 @@
 {
   "smoke": {
-    "source": "reports/2026-12-12T17-01-08-928Z_smoke",
-    "runId": "3aec2b21-d91a-4711-bff3-09cca527fbcc",
+    "source": "reports/2026-12-12T18-14-35-151Z_smoke",
+    "runId": "0671175d-df8e-4bbc-8c8d-325c6f0ffe16",
     "outcome": "passed",
     "k6ExitCode": 0,
     "requestsLoad": 23,
@@ -15,8 +15,8 @@
     }
   },
   "closed": {
-    "source": "reports/2026-12-12T17-01-20-862Z_closed",
-    "runId": "916b27f1-f5bc-48a1-a5a8-39d6141d43c4",
+    "source": "reports/2026-12-12T18-14-46-981Z_closed",
+    "runId": "5ab693e2-d4b9-435f-8535-c5985413400d",
     "outcome": "passed",
     "k6ExitCode": 0,
     "requestsLoad": 553,
@@ -30,8 +30,8 @@
     }
   },
   "open": {
-    "source": "reports/2026-12-12T17-02-17-541Z_open",
-    "runId": "8106629b-1ab1-4fce-992d-ac26b756df22",
+    "source": "reports/2026-12-12T18-15-43-680Z_open",
+    "runId": "f44ee467-4da3-407e-8abe-a7519191e1dd",
     "outcome": "slo_violated",
     "k6ExitCode": 99,
     "requestsLoad": 3899,
@@ -40,8 +40,8 @@
       "transportErrorRate": 0,
       "contractErrorRate": 0,
       "droppedIterations": 0,
-      "checksPassed": 7388,
-      "checksFailed": 416
+      "checksPassed": 7408,
+      "checksFailed": 396
     }
   }
 }
