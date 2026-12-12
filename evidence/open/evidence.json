@@ -1,0 +1,213 @@
+{
+  "runId": "906210e2-e60f-4fb5-b9f1-6130dc4908ec",
+  "profile": "open",
+  "startedAt": "2026-12-12T15:52:53.384Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "apiCommit": "2aa7a155eaf4d2de665940fcfa5a9d8cfc5e3119",
+  "k6Version": "k6 v1.6.1 (commit/2ac2bb560e, go1.25.7, linux/amd64)",
+  "nodeVersion": "v24.24.0",
+  "platform": "linux x64 / 9 CPUs / 10 GiB RAM",
+  "settings": {
+    "thinkTime": 0.5,
+    "closedVus": 8,
+    "arrivalRate": 90,
+    "preAllocatedVus": 200,
+    "maxVus": 300,
+    "sloAvgMs": 400,
+    "sloErrorRate": 0.01
+  },
+  "testSourceSha256": {
+    "test/k6/data/personas.json": "7da66c8cabd448e80d2c8acbab1223db948c1861123421a281bc79082754359d",
+    "test/k6/lib/auth.js": "44ed2bf1d70393ed44f8587dfae1cf0381b40ee7005eee1886017d6fba244fcb",
+    "test/k6/lib/client.js": "21f5c14f218f0f3eb7c22be3413e115f953c6171d7d1fd17379e45700e799daa",
+    "test/k6/lib/config.js": "27ee8b3649849e8f2a71fe8657c3a2293c4ececad046acb00ab6278f6b142839",
+    "test/k6/lib/data.js": "7b965bd07a2e09c488be39e921a277db07288512b0473d17a6322c9b5ee5e918",
+    "test/k6/lib/flows.js": "450459ed67c06e39ae963944e24724412181627cf021dae651043c4b0fab932b",
+    "test/k6/lib/metrics.js": "84201ca87bfea02384ea836614a26c2342f9e2e9999255648f066e20bb01ae05",
+    "test/k6/performance.js": "0761bd70148070d1d2b99c1842068341ada750fcd29f2805fb4be0694c891372"
+  },
+  "command": "k6 run --quiet --out json=metrics.json.gz test/k6/performance.js",
+  "k6ExitCode": 99,
+  "finishedAt": "2026-12-12T15:53:53.692Z",
+  "outcome": "slo_violated",
+  "quality": {
+    "invalidRequestRate": 0,
+    "transportErrorRate": 0,
+    "contractErrorRate": 0,
+    "droppedIterations": 0,
+    "checksPassed": 7398,
+    "checksFailed": 406
+  },
+  "endpoints": [
+    {
+      "name": "orders",
+      "count": 779,
+      "averageMs": 50.56497586906288,
+      "p95Ms": 51.2923556,
+      "minMs": 49.455911,
+      "maxMs": 64.526641,
+      "serverErrors": 203,
+      "applicationErrorRate": 0.2605905006418485,
+      "statuses": {
+        "200": 576,
+        "503": 203
+      },
+      "violatesLatency": false,
+      "violatesErrorRate": true,
+      "urls": [
+        "http://127.0.0.1:3000/orders"
+      ],
+      "examples": [
+        {
+          "timestamp": "2026-12-12T12:52:55.56768604-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/orders",
+          "status": 200,
+          "durationMs": 52.057717
+        },
+        {
+          "timestamp": "2026-12-12T12:52:56.32323244-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/orders",
+          "status": 200,
+          "durationMs": 51.279653
+        }
+      ],
+      "errorExamples": [
+        {
+          "timestamp": "2026-12-12T12:53:04.218906334-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/orders",
+          "status": 503,
+          "durationMs": 51.770246
+        },
+        {
+          "timestamp": "2026-12-12T12:53:04.368822013-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/orders",
+          "status": 503,
+          "durationMs": 51.206454
+        },
+        {
+          "timestamp": "2026-12-12T12:53:04.514635113-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/orders",
+          "status": 503,
+          "durationMs": 51.40113
+        }
+      ],
+      "worstExample": {
+        "timestamp": "2026-12-12T12:52:59.231161134-03:00",
+        "method": "GET",
+        "url": "http://127.0.0.1:3000/orders",
+        "status": 200,
+        "durationMs": 64.526641
+      }
+    },
+    {
+      "name": "products",
+      "count": 1560,
+      "averageMs": 703.8992888858982,
+      "p95Ms": 801.1248637,
+      "minMs": 49.819762,
+      "maxMs": 803.559474,
+      "serverErrors": 0,
+      "applicationErrorRate": 0,
+      "statuses": {
+        "200": 1560
+      },
+      "violatesLatency": true,
+      "violatesErrorRate": false,
+      "urls": [
+        "http://127.0.0.1:3000/products?search=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
+        "http://127.0.0.1:3000/products?search=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10"
+      ],
+      "examples": [
+        {
+          "timestamp": "2026-12-12T12:52:54.560138758-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/products?search=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
+          "status": 200,
+          "durationMs": 53.082179
+        },
+        {
+          "timestamp": "2026-12-12T12:52:54.895911294-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/products?search=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10",
+          "status": 200,
+          "durationMs": 51.52951
+        }
+      ],
+      "errorExamples": [],
+      "worstExample": {
+        "timestamp": "2026-12-12T12:53:15.348347128-03:00",
+        "method": "GET",
+        "url": "http://127.0.0.1:3000/products?search=Smartphone&category=Computers&minPrice=0&maxPrice=10000&page=1&limit=10",
+        "status": 200,
+        "durationMs": 803.559474
+      }
+    },
+    {
+      "name": "search",
+      "count": 1560,
+      "averageMs": 1711.7058636153834,
+      "p95Ms": 2001.15215165,
+      "minMs": 49.631263,
+      "maxMs": 2003.726948,
+      "serverErrors": 0,
+      "applicationErrorRate": 0,
+      "statuses": {
+        "200": 1560
+      },
+      "violatesLatency": true,
+      "violatesErrorRate": false,
+      "urls": [
+        "http://127.0.0.1:3000/search/products?q=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10",
+        "http://127.0.0.1:3000/search/products?q=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10"
+      ],
+      "examples": [
+        {
+          "timestamp": "2026-12-12T12:52:55.156566145-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/search/products?q=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10",
+          "status": 200,
+          "durationMs": 51.950207
+        },
+        {
+          "timestamp": "2026-12-12T12:52:55.377142365-03:00",
+          "method": "GET",
+          "url": "http://127.0.0.1:3000/search/products?q=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10",
+          "status": 200,
+          "durationMs": 53.796257
+        }
+      ],
+      "errorExamples": [],
+      "worstExample": {
+        "timestamp": "2026-12-12T12:53:17.348796797-03:00",
+        "method": "GET",
+        "url": "http://127.0.0.1:3000/search/products?q=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10",
+        "status": 200,
+        "durationMs": 2003.726948
+      }
+    }
+  ],
+  "failedThresholds": [
+    {
+      "metric": "application_errors{endpoint:orders}",
+      "rule": "rate<=0.01"
+    },
+    {
+      "metric": "http_req_duration{endpoint:products}",
+      "rule": "avg<=400"
+    },
+    {
+      "metric": "http_req_duration{endpoint:search}",
+      "rule": "avg<=400"
+    }
+  ],
+  "bonusEndpoints": [
+    "orders",
+    "products",
+    "search"
+  ]
+}
