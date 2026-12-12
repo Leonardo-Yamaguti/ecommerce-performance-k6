@@ -1,0 +1,7 @@
+[
+  { "name": "Cliente Notebook", "term": "Notebook", "category": "Electronics", "minPrice": 0, "maxPrice": 10000 },
+  { "name": "Cliente Smartphone", "term": "Smartphone", "category": "Computers", "minPrice": 0, "maxPrice": 10000 },
+  { "name": "Cliente Audio", "term": "Headphone", "category": "Smartphones", "minPrice": 0, "maxPrice": 10000 },
+  { "name": "Cliente Jogos", "term": "Gaming", "category": "Gaming", "minPrice": 0, "maxPrice": 10000 },
+  { "name": "Cliente Monitor", "term": "Monitor", "category": "Books", "minPrice": 0, "maxPrice": 10000 }
+]
