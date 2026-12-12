@@ -1,7 +1,7 @@
 {
-  "runId": "8106629b-1ab1-4fce-992d-ac26b756df22",
+  "runId": "f44ee467-4da3-407e-8abe-a7519191e1dd",
   "profile": "open",
-  "startedAt": "2026-12-12T17:02:17.541Z",
+  "startedAt": "2026-12-12T18:15:43.680Z",
   "baseUrl": "http://127.0.0.1:3000",
   "apiCommit": "2aa7a155eaf4d2de665940fcfa5a9d8cfc5e3119",
   "k6Version": "k6 v1.6.1 (commit/2ac2bb560e, go1.25.7, linux/amd64)",
@@ -23,35 +23,35 @@
     "test/k6/lib/config.js": "6fa3b7c3ddea85d3b57ba8d9d5177dbe90e9f361f7a75a4a85952f1d0b5512d6",
     "test/k6/lib/data.js": "ceafb9e77b702c7d413a252ac13ae852c638e863da8f5d528e4dbfd033fec905",
     "test/k6/lib/flows.js": "eb1acc185f16cd050385f12beaef073c73b58a60d1db657293ea8814faf56933",
-    "test/k6/lib/metrics.js": "f95e8cbe9bc6ca62ae0942770f04ce02aa15788a7237bd42495c28cdace267b2",
+    "test/k6/lib/metrics.js": "0702ee948a6b44fc936f703e84cbcf367d81268315966beb5f6cf7b29b89f199",
     "test/k6/lib/workload.mjs": "51d236e7994d55a0dbbb816a6b0157d09a6b39f31899f3cac93a61da8ab2636e",
     "test/k6/performance.js": "0761bd70148070d1d2b99c1842068341ada750fcd29f2805fb4be0694c891372"
   },
   "command": "k6 run --quiet --out json=metrics.json.gz test/k6/performance.js",
   "k6ExitCode": 99,
-  "finishedAt": "2026-12-12T17:03:17.772Z",
+  "finishedAt": "2026-12-12T18:16:44.008Z",
   "outcome": "slo_violated",
   "quality": {
     "invalidRequestRate": 0,
     "transportErrorRate": 0,
     "contractErrorRate": 0,
     "droppedIterations": 0,
-    "checksPassed": 7388,
-    "checksFailed": 416
+    "checksPassed": 7408,
+    "checksFailed": 396
   },
   "endpoints": [
     {
       "name": "orders",
       "count": 779,
-      "averageMs": 50.73091224005133,
-      "p95Ms": 51.4862238,
-      "minMs": 49.501743,
-      "maxMs": 68.119768,
-      "serverErrors": 208,
-      "applicationErrorRate": 0.26700898587933247,
+      "averageMs": 50.60738166110396,
+      "p95Ms": 51.3269089,
+      "minMs": 49.420308,
+      "maxMs": 63.536877,
+      "serverErrors": 198,
+      "applicationErrorRate": 0.25417201540436457,
       "statuses": {
-        "200": 571,
-        "503": 208
+        "200": 581,
+        "503": 198
       },
       "violatesLatency": false,
       "violatesErrorRate": true,
@@ -67,58 +67,58 @@
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T14:02:19.644619289-03:00",
+          "timestamp": "2026-12-12T15:15:45.877604045-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/orders",
           "status": 200,
-          "durationMs": 52.340052
+          "durationMs": 51.630974
         },
         {
-          "timestamp": "2026-12-12T14:02:20.399372498-03:00",
+          "timestamp": "2026-12-12T15:15:46.632761437-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/orders",
           "status": 200,
-          "durationMs": 51.767544
+          "durationMs": 51.154014
         }
       ],
       "errorExamples": [
         {
-          "timestamp": "2026-12-12T14:02:29.142324271-03:00",
+          "timestamp": "2026-12-12T15:15:56.23835658-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/orders",
           "status": 503,
-          "durationMs": 51.812091
+          "durationMs": 50.749289
         },
         {
-          "timestamp": "2026-12-12T14:02:30.119625395-03:00",
+          "timestamp": "2026-12-12T15:15:56.467441351-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/orders",
           "status": 503,
-          "durationMs": 51.03735
+          "durationMs": 51.299568
         },
         {
-          "timestamp": "2026-12-12T14:02:31.854648505-03:00",
+          "timestamp": "2026-12-12T15:15:59.051211756-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/orders",
           "status": 503,
-          "durationMs": 51.705502
+          "durationMs": 50.863096
         }
       ],
       "worstExample": {
-        "timestamp": "2026-12-12T14:02:23.310971733-03:00",
+        "timestamp": "2026-12-12T15:15:49.540554362-03:00",
         "method": "GET",
         "url": "http://127.0.0.1:3000/orders",
         "status": 200,
-        "durationMs": 68.119768
+        "durationMs": 63.536877
       }
     },
     {
       "name": "products",
       "count": 1560,
-      "averageMs": 704.3764059384604,
-      "p95Ms": 801.2461161,
-      "minMs": 49.977795,
-      "maxMs": 804.954432,
+      "averageMs": 703.903180498077,
+      "p95Ms": 801.11041155,
+      "minMs": 49.540479,
+      "maxMs": 807.26049,
       "serverErrors": 0,
       "applicationErrorRate": 0,
       "statuses": {
@@ -158,36 +158,36 @@
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T14:02:18.636490844-03:00",
+          "timestamp": "2026-12-12T15:15:44.869016639-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/products?search=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 53.117683
+          "durationMs": 52.694972
         },
         {
-          "timestamp": "2026-12-12T14:02:18.973202425-03:00",
+          "timestamp": "2026-12-12T15:15:45.207210956-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/products?search=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 51.876335
+          "durationMs": 51.996276
         }
       ],
       "errorExamples": [],
       "worstExample": {
-        "timestamp": "2026-12-12T14:02:52.637073746-03:00",
+        "timestamp": "2026-12-12T15:16:12.162525607-03:00",
         "method": "GET",
-        "url": "http://127.0.0.1:3000/products?search=Gaming&category=Gaming&minPrice=0&maxPrice=10000&page=1&limit=10",
+        "url": "http://127.0.0.1:3000/products?search=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10",
         "status": 200,
-        "durationMs": 804.954432
+        "durationMs": 807.26049
       }
     },
     {
       "name": "search",
       "count": 1560,
-      "averageMs": 1713.0817702750019,
-      "p95Ms": 2001.3207436,
-      "minMs": 49.511145,
-      "maxMs": 2003.320646,
+      "averageMs": 1711.6858739378226,
+      "p95Ms": 2001.184695,
+      "minMs": 49.489115,
+      "maxMs": 2004.628665,
       "serverErrors": 0,
       "applicationErrorRate": 0,
       "statuses": {
@@ -227,27 +227,27 @@
       ],
       "examples": [
         {
-          "timestamp": "2026-12-12T14:02:19.232249656-03:00",
+          "timestamp": "2026-12-12T15:15:45.465779223-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/search/products?q=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 52.177137
+          "durationMs": 51.701616
         },
         {
-          "timestamp": "2026-12-12T14:02:19.449821725-03:00",
+          "timestamp": "2026-12-12T15:15:45.684668354-03:00",
           "method": "GET",
           "url": "http://127.0.0.1:3000/search/products?q=Notebook&category=Electronics&minPrice=0&maxPrice=10000&page=1&limit=10",
           "status": 200,
-          "durationMs": 50.918586
+          "durationMs": 51.49631
         }
       ],
       "errorExamples": [],
       "worstExample": {
-        "timestamp": "2026-12-12T14:03:05.313952765-03:00",
+        "timestamp": "2026-12-12T15:16:18.381503056-03:00",
         "method": "GET",
-        "url": "http://127.0.0.1:3000/search/products?q=Monitor&category=Books&minPrice=0&maxPrice=10000&page=1&limit=10",
+        "url": "http://127.0.0.1:3000/search/products?q=Headphone&category=Smartphones&minPrice=0&maxPrice=10000&page=1&limit=10",
         "status": 200,
-        "durationMs": 2003.320646
+        "durationMs": 2004.628665
       }
     }
   ],
@@ -257,12 +257,12 @@
       "rule": "avg<=400"
     },
     {
-      "metric": "application_errors{endpoint:orders,phase:load}",
-      "rule": "rate<=0.01"
-    },
-    {
       "metric": "http_req_duration{endpoint:products,phase:load}",
       "rule": "avg<=400"
+    },
+    {
+      "metric": "application_errors{endpoint:orders,phase:load}",
+      "rule": "rate<=0.01"
     }
   ],
   "bonusEndpoints": [

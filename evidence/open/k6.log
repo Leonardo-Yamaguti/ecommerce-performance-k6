@@ -1,8 +1,8 @@
 
 Perfil: open
 Thresholds violados: 3
-http_req_duration{endpoint:search,phase:load}: avg<=400
-application_errors{endpoint:orders,phase:load}: rate<=0.01
 http_req_duration{endpoint:products,phase:load}: avg<=400
+application_errors{endpoint:orders,phase:load}: rate<=0.01
+http_req_duration{endpoint:search,phase:load}: avg<=400
 Resumo JSON gravado; exportação do dashboard verificada pelo runner.
-time="2026-12-12T14:03:17-03:00" level=error msg="thresholds on metrics 'application_errors{endpoint:orders,phase:load}, http_req_duration{endpoint:products,phase:load}, http_req_duration{endpoint:search,phase:load}' have been crossed"
+time="2026-12-12T15:16:44-03:00" level=error msg="thresholds on metrics 'application_errors{endpoint:orders,phase:load}, http_req_duration{endpoint:products,phase:load}, http_req_duration{endpoint:search,phase:load}' have been crossed"
