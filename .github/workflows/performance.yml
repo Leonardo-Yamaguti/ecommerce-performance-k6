@@ -1,0 +1,39 @@
+name: Carga K6 e evidências de SLO
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Perfil (open pode reprovar pelos SLOs da API)
+        required: true
+        default: all
+        type: choice
+        options: [all, closed, open]
+permissions:
+  contents: read
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: grafana/setup-k6-action@v1
+        with:
+          k6-version: '1.6.1'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run verify:api
+      - name: Executar perfil selecionado (exit code 99 preservado)
+        env:
+          SELECTED_PROFILE: ${{ inputs.profile }}
+        run: node scripts/run-performance.cjs "$SELECTED_PROFILE"
+      - name: Publicar dashboard, métricas e evidências mesmo com SLO reprovado
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: carga-k6-${{ github.run_id }}
+          path: reports/
+          if-no-files-found: error
+          retention-days: 30

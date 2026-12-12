@@ -1,0 +1,34 @@
+name: Validação do projeto
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: grafana/setup-k6-action@v1
+        with:
+          k6-version: '1.6.1'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run verify:api
+      - run: npm test
+      - name: Smoke K6 com API real local
+        run: npm run perf:smoke
+      - name: Publicar evidências do smoke
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-k6-${{ github.run_id }}
+          path: reports/
+          if-no-files-found: error
+          retention-days: 30
