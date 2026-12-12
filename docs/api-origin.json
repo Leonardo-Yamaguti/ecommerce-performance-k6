@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/tiagotaq/ecommerce_performance_lab_api",
+  "commit": "2aa7a155eaf4d2de665940fcfa5a9d8cfc5e3119",
+  "retrievedAt": "2026-12-12",
+  "files": {
+    "src/app.js": "8c7a521fad341af732fd92bc29d949a88d5b54880fbb4ef91c5b45cc3f97428b",
+    "src/middlewares/auth.js": "f5d630969e2b3529e130ba7d685d5013b44782e9a119fe95d60705a4aa78b58e",
+    "src/middlewares/errors.js": "e66d6337ff9585dc7dd57b6cc00a6876a80ab1e740c5fd01f96d635a6c6e1d90",
+    "src/middlewares/requestRate.js": "f472b138a38f14fe5345fbfe0737f598aefdaf1cb23e7da576c109d89c4e1fb7",
+    "src/server.js": "8248ef26d7406564f4389f62de8737dbc43679c472434d7b1a04be41de43f2ba",
+    "src/services/requestRateMonitor.js": "12d1e8930688df5089193ad5e568f7e344fe85b8d1f27de29377e5c110063dc5",
+    "src/storage/db.js": "dbe614d2c9b04cebaf399ca1c05ba0342774b2778e8cff129652d46044effc93",
+    "src/utils/performance.js": "ce8536e7b33accb96aa4621e6b1f5871a603814f2b0a8be3428034990b4253c1"
+  }
+}
