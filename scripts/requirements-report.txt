@@ -1,0 +1,3 @@
+# Opcional: apenas para regenerar o PDF. Não é necessário para executar K6.
+reportlab==4.4.9
+matplotlib==3.10.8
