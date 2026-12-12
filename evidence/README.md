@@ -1,32 +1,36 @@
 # Evidências selecionadas para entrega
 
-Estas execuções foram realizadas localmente em 12/12/2026 com a versão de teste entregue. A identificação, ambiente, carga e hashes estão em cada `run.json`; `selection.json` relaciona os perfis.
+Execuções reais de 12/12/2026 com os arquivos de teste entregues. `selection.json` identifica os perfis; cada `run.json` contém configuração, versões e hashes dos testes.
 
-## Arquivos para anexar
+## Arquivos de entrega
 
-- [Relatório de bônus em PDF](Relatorio_Bonus_K6.pdf)
-- [Dashboard HTML nativo do perfil aberto](open/dashboard.html) (no GitHub, baixe o arquivo para abrir no navegador)
-- [Evidência detalhada em Markdown](open/evidence.md)
-- [Métricas e exemplos em JSON](open/evidence.json)
+- [Documento de bônus em PDF](Relatorio_Bonus_K6.pdf)
+- [Web dashboard HTML nativo do K6](open/dashboard.html) - baixe para abrir no navegador
+- [Relatório detalhado das requests](open/evidence.md)
+- [Métricas calculadas e exemplos](open/evidence.json)
 - [Resumo nativo K6](open/summary.json)
 - [Pontos brutos comprimidos](open/metrics.json.gz)
 
-## Resultados do perfil aberto
+## Carga aberta
 
-| Endpoint | Requests | Média (ms) | HTTP 5xx | Erros |
+| Endpoint | Requests | Média (ms) | HTTP 5xx | Erros 5xx |
 |---|---:|---:|---:|---:|
-| GET /orders | 779 | 50,56 | 203 | 26,06% |
-| GET /products | 1560 | 703,90 | 0 | 0,00% |
-| GET /search/products | 1560 | 1711,71 | 0 | 0,00% |
+| GET /orders | 779 | 50,73 | 208 | 26,70% |
+| GET /products | 1560 | 704,38 | 0 | 0,00% |
+| GET /search/products | 1560 | 1713,08 | 0 | 0,00% |
 
-SLOs: média até 400 ms e erros da aplicação até 1%. Três endpoints violaram os limites. Houve zero 4xx, falhas de transporte, contratos inesperados e iterações descartadas. A reprovação de SLO (exit code 99) foi mantida.
+Os SLOs do enunciado são média até 400 ms e erros da aplicação até 1%. Três endpoints violaram os limites. Houve zero 4xx, falhas de transporte, contratos inesperados e iterações descartadas. A reprovação (exit code 99) foi preservada.
+
+Todas as cinco personas foram utilizadas nas consultas de produtos e buscas, mantendo o mix 40/40/20 e uma request por iteração. Contagens, médias e taxas de erro são recalculadas por streaming e conferidas no resumo nativo. O p95 é obtido do resumo nativo por endpoint e phase=load.
 
 ## Controles
 
-Smoke e modelo fechado passaram em todos os checks e thresholds. Os dashboards e métricas completos estão em `smoke/` e `closed/`. A pasta `open/` contém a execução usada no PDF. Os erros 503 são da API original, sem requisições negativas ou retries no teste de carga.
+Smoke e modelo fechado passaram em todos os checks e thresholds. `smoke/` e `closed/` contêm seus dashboards e métricas. Login e cadastro são POST nos testes e nos relatórios. Nenhum request inválido intencional ou retry foi utilizado na carga.
 
-## Reproduzir e regenerar
+## Reproduzir
 
-Execute `npm ci` e `npm run perf:all` na raiz com Node 22+ e k6 1.6.1. Novas execuções ficam em `reports/` e não substituem esta evidência. Para regenerar o PDF desta execução, opcionalmente use Python 3.11+, instale `scripts/requirements-report.txt` e execute `python scripts/make-bonus-report.py`.
+Instale Node 22+ e k6 1.6.1, execute `npm ci` e `npm run perf:all`. O runner confere a versão do k6, inicia a API local, espera disponibilidade e gera novas saídas em `reports/`.
 
-O documento e as métricas representam este laboratório local. As taxas de erro são probabilísticas; os números exatos podem variar.
+Para regenerar o PDF desta evidência: Python 3.11+, `pip install -r scripts/requirements-report.txt` e `python scripts/make-bonus-report.py`. Python não é necessário para executar o teste K6.
+
+As falhas 503 são probabilísticas da API original. Os números podem variar entre execuções. Os testes unitários usam fixtures sintéticos isolados; as evidências desta pasta são exclusivamente das execuções reais.
