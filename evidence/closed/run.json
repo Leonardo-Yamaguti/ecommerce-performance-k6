@@ -1,0 +1,32 @@
+{
+  "runId": "03a84531-5ac7-4143-8cca-8b54dacffefd",
+  "profile": "closed",
+  "startedAt": "2026-12-12T15:51:56.819Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "apiCommit": "2aa7a155eaf4d2de665940fcfa5a9d8cfc5e3119",
+  "k6Version": "k6 v1.6.1 (commit/2ac2bb560e, go1.25.7, linux/amd64)",
+  "nodeVersion": "v24.24.0",
+  "platform": "linux x64 / 9 CPUs / 10 GiB RAM",
+  "settings": {
+    "thinkTime": 0.5,
+    "closedVus": 8,
+    "arrivalRate": 90,
+    "preAllocatedVus": 200,
+    "maxVus": 300,
+    "sloAvgMs": 400,
+    "sloErrorRate": 0.01
+  },
+  "testSourceSha256": {
+    "test/k6/data/personas.json": "7da66c8cabd448e80d2c8acbab1223db948c1861123421a281bc79082754359d",
+    "test/k6/lib/auth.js": "44ed2bf1d70393ed44f8587dfae1cf0381b40ee7005eee1886017d6fba244fcb",
+    "test/k6/lib/client.js": "21f5c14f218f0f3eb7c22be3413e115f953c6171d7d1fd17379e45700e799daa",
+    "test/k6/lib/config.js": "27ee8b3649849e8f2a71fe8657c3a2293c4ececad046acb00ab6278f6b142839",
+    "test/k6/lib/data.js": "7b965bd07a2e09c488be39e921a277db07288512b0473d17a6322c9b5ee5e918",
+    "test/k6/lib/flows.js": "450459ed67c06e39ae963944e24724412181627cf021dae651043c4b0fab932b",
+    "test/k6/lib/metrics.js": "84201ca87bfea02384ea836614a26c2342f9e2e9999255648f066e20bb01ae05",
+    "test/k6/performance.js": "0761bd70148070d1d2b99c1842068341ada750fcd29f2805fb4be0694c891372"
+  },
+  "command": "k6 run --quiet --out json=metrics.json.gz test/k6/performance.js",
+  "k6ExitCode": 0,
+  "finishedAt": "2026-12-12T15:52:53.361Z"
+}
